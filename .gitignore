@@ -1,0 +1,21 @@
+# 环境凭据：仅提交 dev（占位/开发用），stag/prod 由 Jenkins Secret file 在 CI 注入
+configs/env/*.yaml
+!configs/env/dev.yaml
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# venv
+.venv/
+
+# IDE
+.idea/
+.vscode/
+
+# Playwright 测试产物
+test-results/
+playwright-report/
+artifacts/
+.auth/

@@ -1,0 +1,4 @@
+# urls for the parabank application
+register: "/parabank/register.htm"
+login: "/parabank/index.htm"
+accounts_overview: "/overview.htm"

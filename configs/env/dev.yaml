@@ -1,0 +1,5 @@
+# dev 环境配置（可提交到 git；仅放开发占位凭据）
+base_url: "https://parabank.parasoft.com/"
+admin_user: "dev_admin"
+admin_pass: "dev123"
+api_key: "dev-xxx"
